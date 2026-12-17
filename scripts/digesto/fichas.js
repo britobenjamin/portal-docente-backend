@@ -15,6 +15,7 @@ export const CATEGORIAS = [
   'Traslados',
   'Convivencia y evaluación',
   'Organización escolar',
+  'Salud',
   'Otros',
 ];
 export const NIVELES = ['Inicial', 'Primario', 'Secundario', 'Superior', 'Todos los niveles'];
